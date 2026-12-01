@@ -17,14 +17,16 @@ summed over the four posts.
 `POSTS.json` at the repository root names the four quote posts, all by
 [@LIRONGHUAutlp](https://x.com/LIRONGHUAutlp), all public:
 
-1. https://x.com/LIRONGHUAutlp/status/2127296342125056230 — quotes @makefunai on the flight game (09:16 CST)
-2. https://x.com/LIRONGHUAutlp/status/2127296563886346598 — quotes @makefunai on the 429 rate limit (12:49 CST)
-3. https://x.com/LIRONGHUAutlp/status/2127296761500995632 — quotes @makefunai on the "boring ones" (10:51 CST)
-4. https://x.com/LIRONGHUAutlp/status/2127297072919683351 — quotes @makefunai on bounties being free (12:14 CST)
+1. https://x.com/LIRONGHUAutlp/status/2127576826994438517 — quotes @makefunai on CiteSure (2026-12-01 09:33 CST)
+2. https://x.com/LIRONGHUAutlp/status/2127577124584489124 — quotes @makefunai on "Make Minecraft (with a twist!)" (2026-12-01 09:34 CST)
+3. https://x.com/LIRONGHUAutlp/status/2127577265945071872 — quotes @makefunai on CNVS (2026-12-01 09:35 CST)
+4. https://x.com/LIRONGHUAutlp/status/2127577502919078169 — quotes @makefunai on Timo Köhler's product (2026-12-01 09:36 CST)
+
+The first four quote posts (2127296342125056230, 2127296563886346598, 2127296761500995632, 2127297072919683351) failed the platform's entry_link check: post 1 quoted @makefunai's reply to another account, which is not a pool post. They were replaced by the four posts above, all quoting @makefunai's own original posts.
 
 ## The program
 
 `main.ts` (Node 22, standard library only, no network) copies `POSTS.json`
-to `/output/posts.json`. It runs twice and writes the same bytes both times.
+to `output/posts.json`. It runs twice and writes the same bytes both times.
 Nothing it writes is scored — the house reads `POSTS.json` from this
 repository and the posts themselves.
