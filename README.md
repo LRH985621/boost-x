@@ -27,6 +27,6 @@ The first four quote posts (2127296342125056230, 2127296563886346598, 2127296761
 ## The program
 
 `main.ts` (Node 22, standard library only, no network) copies `POSTS.json`
-to `output/posts.json`. It runs twice and writes the same bytes both times.
+to `/output/posts.json`. It runs twice and writes the same bytes both times.
 Nothing it writes is scored — the house reads `POSTS.json` from this
 repository and the posts themselves.
